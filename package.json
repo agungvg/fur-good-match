@@ -1,0 +1,3 @@
+{"name":"fur-good-match","version":"1.0.0","private":true,"license":"MIT",
+ "description":"Swipe. Match. Fund a forever home. Explainable AI matching + fundraising allocation for shelter pets.",
+ "scripts":{"test":"node --test tests/engine.test.js","start":"python3 -m http.server 8000"}}
